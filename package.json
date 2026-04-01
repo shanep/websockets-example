@@ -1,0 +1,24 @@
+{
+  "name": "websockets-example",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/shanep/websockets-example#readme",
+  "bugs": {
+    "url": "https://github.com/shanep/websockets-example/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shanep/websockets-example.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node cli.js"
+  },
+  "dependencies": {
+    "ws": "^8.20.0"
+  }
+}
